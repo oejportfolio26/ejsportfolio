@@ -1,0 +1,462 @@
+@import url('https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Train+One&display=swap');
+
+/* 공통 */
+* {
+    padding: 0;
+    margin: 0;
+    position: relative;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'SUIT Variable', sans-serif;
+    color: #333333;
+}
+
+p {
+    font-size: 14px;
+}
+
+.btn-group {
+    border-top: 1px solid #dddddd;
+    border-bottom: 1px solid #dddddd;
+    width: 1800px;
+    padding: 20px 90px;
+    display: flex;
+    gap: 10px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    text-transform: uppercase;
+}
+
+.btn {
+    padding: 10px;
+}
+
+.active {
+    background-color: #B7D894;
+    font-weight: 700;
+}
+
+.section {
+    box-sizing: border-box;
+}
+
+.container {
+    display: grid;
+    gap: 20px;
+}
+
+
+/* 메인 */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #B7D894;
+    color: white;
+    min-height: 800px;
+    width: 100%;
+}
+
+main .container {
+    border: 3px solid white;
+    width: 100%;
+    max-width: 1717px;
+    height: 700px;
+    border-radius: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main h1 {
+    font-size: 300px;
+    letter-spacing: -30px;
+    text-transform: uppercase;
+    font-family: "Train One", system-ui;
+}
+
+main .text1 {
+    display: flex;
+    gap: 200px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+main .text2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 12px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+main .key {
+    display: flex;
+    padding: 6px 16px;
+    color: white;
+    font-size: 18px;
+}
+
+@media(max-width:1000px) {
+    main .container {
+        width: 350px;
+    }
+
+    main h1 {
+        font-size: 100px;
+        letter-spacing: -15px;
+    }
+
+    main h2 {
+        font-size: 20px;
+    }
+
+    main .text1 {
+        display: block;
+    }
+
+    main .text2 {
+        padding-top: 40px;
+    }
+
+    main .key {
+        font-size: 14px;
+    }
+}
+
+
+/* 섹션1 */
+.section1 .container {
+    display: flex;
+    align-items: center;
+    max-width: 1500px;
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 20px;
+    margin-bottom: 100px;
+}
+
+.section1 img {
+    width: 100%;
+    display: block;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+.section1 .item {
+    text-align: center;
+    color: #FF3366;
+
+}
+
+
+/* 섹션2 */
+.section2 .container {
+    display: flex;
+    align-items: center;
+    max-width: 1500px;
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 20px;
+    margin-bottom: 100px;
+}
+
+.section2 img {
+    width: 100%;
+    display: block;
+    padding-bottom: 20px;
+}
+
+.section2 .item1 {
+    text-align: center;
+    color: #FF3366;
+}
+
+.section2 .item2 {
+    text-align: center;
+    color: #FF9A00;
+}
+
+
+/* 섹션3 */
+.section3 .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 20px;
+    margin-bottom: 100px;
+}
+
+.section3 img {
+    width: 100%;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.section3 .item {
+    text-align: center;
+    color: #FF9A00;
+}
+
+
+/* 섹션4 */
+.section4 .container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    max-width: 1500px;
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 20px;
+    margin-bottom: 100px;
+}
+
+.section4 img {
+    width: 100%;
+    display: block;
+    padding-bottom: 20px;
+}
+
+.section4 .item {
+    text-align: center;
+    color: #FF9A00;
+}
+
+.section4 .item5,
+.section4 .item6,
+.section4 .item7,
+.section4 .item8 {
+    text-align: center;
+    color: #31A8FF;
+}
+
+
+/* 섹션5 */
+.section5 .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    max-width: 1500px;
+    width: calc(100% - 230px);
+    margin: 0 auto;
+    padding-top: 20px;
+    margin-bottom: 100px;
+}
+
+.section5 img {
+    width: 100%;
+    display: block;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+.section5 .item {
+    text-align: center;
+    color: #31A8FF;
+}
+
+
+/* 섹션6 */
+.section6 .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    max-width: 1500px;
+    width: calc(100% - 230px);
+    margin: 0 auto;
+    padding-top: 20px;
+    margin-bottom: 100px;
+}
+
+.section6 img {
+    width: 100%;
+    display: block;
+    padding-bottom: 20px;
+    cursor: pointer;
+}
+
+.section6 .item {
+    text-align: center;
+    color: #31A8FF;
+}
+
+.pop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    width: 100%;
+    height: 100%;
+}
+
+.pop .bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background-color: black;
+    opacity: 0.6;
+}
+
+.pop .cont {
+    width: 600px;
+    height: 100%;
+    margin: 0 auto;
+    overflow: auto;
+}
+
+.pop .x-btn {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: 20px;
+    right: 0;
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* 초기값 */
+.pop {
+    display: none;
+}
+
+
+/* 섹션7 */
+.section7 .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    max-width: 1500px;
+    width: calc(100% - 230px);
+    margin: 0 auto;
+    padding-top: 20px;
+    margin-bottom: 100px;
+}
+
+.section7 img {
+    width: 100%;
+    display: block;
+    padding-bottom: 20px;
+    cursor: pointer;
+}
+
+.section7 .item {
+    text-align: center;
+    color: black;
+}
+
+.section7 .pop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    width: 100%;
+    height: 100%;
+}
+
+.section7 .pop .bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background-color: black;
+    opacity: 0.6;
+}
+
+.section7 .pop .cont {
+    width: 600px;
+    height: 100%;
+    margin: 0 auto;
+    overflow: auto;
+}
+
+.section7 .pop .x-btn {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: 20px;
+    right: 0;
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.section7 .text {
+    grid-column: 1 / -1;
+    justify-self: center;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.section7 .text a:hover {
+    color: white;
+}
+
+.section7 .text a {
+    display: block;
+    text-align: center;
+    background-color: #B7D894;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* 초기값 */
+.section7 .pop {
+    display: none;
+}
+
+.top {
+    border: 1px solid black;
+    border-radius: 50px;
+    background-color: none;
+    font-size: 14px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    cursor: pointer;
+}
